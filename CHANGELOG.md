@@ -1,0 +1,39 @@
+# Changelog
+
+What changed in each release, newest first.
+
+## 2026-12-07: first release
+
+### New
+
+- Friend chat rooms: you can open a chat window with your friends from the friend list.
+- Up to 4 inventory expansions (the default is 2).
+- Discord status: your character, level, resets and map can show in Discord.
+- Windowed mode at any resolution you choose, no longer stuck at 800x600.
+- New GM commands to set a character's zen, ruud, level, master level and stats.
+
+### Events
+
+- Blood Castle and Chaos Castle can be entered from the event window (Ctrl+T).
+- Blood Castle has its monsters again.
+- The Enter button of the event window no longer says the castle is full when it is empty.
+- Crywolf is now fully elemental, as in Season 22: every attacker, not only Balgass, has the element of the week. The element changes every Thursday.
+
+### Fixed
+
+- Moving to Siege, Market and the instanced maps (Labyrinth of Dimensions, quests) no longer sends you back.
+- The warehouse shows your items, and it opens on Event Square and on the Market server.
+- Normal chat is shown.
+- Cash shop purchases work.
+- Items from the newer seasons, such as Crusader cloaks, can be moved and equipped.
+- Using one jewel from a stack uses only one, not the whole stack, and the stack no longer disappears from view.
+- Quests are saved per character, not shared by every character of the account.
+- Enhanced skills from the skill tree work.
+- Errtels load and keep their options.
+- The server list shows up right away.
+
+### Known issues
+
+- Full screen mode crashes the game; use windowed mode.
+- Arca and BattleCore servers are not set up.
+- The chaos machine may show the wrong items.

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	IGC.ConnectServer S22 (zSources/ConnectServer): servers as loaded in IGC.ConnectServer_dump.exe.
+	The suite ships IP="PUBLIC_IP"; here 127.0.0.1 for a server running on one machine.
+	Code    = ServerCode of GameServer.ini
+	Port    = GameServerPort of GameServer.ini
+	Visible = 1 shows the server in the client list (it also needs the UDP state of its GameServer)
+-->
+<ServerList>
+	<Server Code="0" Name="Regular" IP="127.0.0.1" Port="57900" Visible="1" />
+	<Server Code="12" Name="Market" IP="127.0.0.1" Port="57912" Visible="0" />
+	<Server Code="13" Name="Arca" IP="127.0.0.1" Port="57913" Visible="0" />
+	<Server Code="14" Name="Siege" IP="127.0.0.1" Port="57914" Visible="0" />
+	<Server Code="15" Name="Instance" IP="127.0.0.1" Port="57915" Visible="0" />
+	<Server Code="480" Name="BattleCore" IP="127.0.0.1" Port="57120" Visible="1" />
+</ServerList>
