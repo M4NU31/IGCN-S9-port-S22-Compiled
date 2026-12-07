@@ -2,7 +2,7 @@
 
 A ready-to-run MU Online server for testing: the Season 9 server files (IGCN) ported to Season 22. Everything is already built; you only set up the database and start it.
 
-The source code is in [IGCN-S9-port-S22](https://github.com/M4NU31/IGCN-S9-port-S22). What changed in each release is in [CHANGELOG.md](CHANGELOG.md).
+The source code is in [M4NU31-IGCN-S9-port-S22](https://github.com/M4NU31/M4NU31-IGCN-S9-port-S22). What changed in each release is in [CHANGELOG.md](CHANGELOG.md).
 
 ## What is here
 
