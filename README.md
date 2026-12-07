@@ -16,7 +16,7 @@ The source code is in [M4NU31-IGCN-S9-port-S22](https://github.com/M4NU31/M4NU31
 The game client and the client editor are too big for GitHub, so they are on Google Drive:
 
 - **Game client** (Season 22, ready to play): https://drive.google.com/file/d/1Z-5lIkRX8leXwRhQb7kf95M_N2ZcoiTg/view?usp=sharing
-- **Sephirot Core Client Editor** (sets the server IP and the client settings): https://drive.google.com/file/d/1gg3ZtJCE--21_tl6iAJVqBdckRQ87DNu/view?usp=sharing
+- **Sephirot Core Client Editor** (sets the server IP and the client settings): https://drive.google.com/file/d/18t5eR_dZZRGpVEYsnNMWFIAY0a2U_aId/view?usp=sharing
 
 ## What you need
 
