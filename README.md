@@ -58,14 +58,22 @@ Close the game before saving: it reads these files only when it starts.
 
 ## Playing from other PCs
 
-The package is set to `127.0.0.1`, which only works on the server's own PC. For other players, replace `127.0.0.1` with the server's network IP (LAN or public) in:
+Everything is set to `127.0.0.1`, which only works when the game runs on the server's own PC. For players on other PCs, put the server's network IP (LAN, or public for players over the internet) in these places:
 
-- `Server\IGCData\MapServerInfo.xml`: every `<Server ... IP="...">` line.
-- `Server\2. ConnectServer\ServerList.xml`: every `<Server ... IP="...">` line.
-- `Server\1. DataServer\config.ini`: `ChatServerIP`.
-- The game client: the server IP, with the client editor (Connection & Identity).
+| Where | What to change |
+|---|---|
+| `Server\IGCData\MapServerInfo.xml` | `IP="..."` on every `<Server Code=...>` line (Regular, Market, Arca, Siege, Instance, BattleCore) |
+| `Server\2. ConnectServer\ServerList.xml` | `IP="..."` on every `<Server Code=...>` line |
+| `Server\1. DataServer\config.ini` | `ChatServerIP` |
+| The game client | the server IP, with the client editor (Connection & Identity) |
 
-Then allow these TCP ports in Windows Firewall: 44406, 57900, 57912, 57914, 57915 and 57980. Restart the servers after any change.
+**Leave these at `127.0.0.1`.** They are how the servers talk to each other, and they all run on the same PC:
+
+- `GameServer.ini` in each GameServer folder: `JoinServerIP`, `DataServerIP`, `ExDBIP`, `ConnectServerIP`.
+- `Server\3. ChatServer\ChatServer.ini`: `IP` under `[ExDB]`. Also leave `ListenIP = 0.0.0.0` as it is (it means "listen on every network card").
+- `Server\1. DataServer\AllowedIPList.xml`.
+
+Then allow these TCP ports in Windows Firewall: 44406, 57900, 57912, 57914, 57915 and 57980. For players over the internet, forward the same ports on your router to the server's PC. Restart the servers after any change.
 
 ## Community
 
