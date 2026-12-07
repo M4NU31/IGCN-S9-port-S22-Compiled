@@ -6,6 +6,7 @@ What changed in each release, newest first.
 
 ### New
 
+- Ready-to-play game client and the Sephirot Core Client Editor, a tool to set the server IP, window size and other client options without editing files (both on Google Drive, see the README).
 - Friend chat rooms: you can open a chat window with your friends from the friend list.
 - Up to 4 inventory expansions (the default is 2).
 - Discord status: your character, level, resets and map can show in Discord.

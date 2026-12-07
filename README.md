@@ -1,6 +1,6 @@
 # IGCN S9 port S22: ready to run
 
-A ready-to-run MU Online Season 22 server for testing. Everything is already built; you only set up the database and start it.
+A ready-to-run MU Online server for testing: the Season 9 server files (IGCN) ported to Season 22. Everything is already built; you only set up the database and start it.
 
 The source code is in [IGCN-S9-port-S22](https://github.com/M4NU31/IGCN-S9-port-S22). What changed in each release is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -10,16 +10,20 @@ The source code is in [IGCN-S9-port-S22](https://github.com/M4NU31/IGCN-S9-port-
 |---|---|
 | `Server` | The servers, their settings (`IGCData`) and `StartServers.bat` |
 | `Database` | The scripts that create the database tables |
-| `Client` | `IGC.dll`, the file that goes into your Season 22 game folder |
 
-The game client itself is not included: you need your own Season 22 client.
+## Downloads
+
+The game client and the client editor are too big for GitHub, so they are on Google Drive:
+
+- **Game client** (Season 22, ready to play): https://drive.google.com/file/d/1Z-5lIkRX8leXwRhQb7kf95M_N2ZcoiTg/view?usp=sharing
+- **Sephirot Core Client Editor** (sets the server IP and the client settings): https://drive.google.com/file/d/1gg3ZtJCE--21_tl6iAJVqBdckRQ87DNu/view?usp=sharing
 
 ## What you need
 
 - Windows 10 or 11.
 - Microsoft SQL Server (the free Express edition is enough) and SQL Server Management Studio.
 - The Microsoft Visual C++ Redistributable 2015-2022, both the **x64** version (servers) and the **x86** version (game).
-- A Season 22 game client.
+- The game client and the client editor (see Downloads).
 
 ## Setup
 
@@ -36,10 +40,21 @@ Run `Server\StartServers.bat`. It opens the DataServer, ConnectServer, ChatServe
 
 ### 3. Game client
 
-1. Copy `Client\IGC.dll` into your game folder, replacing the old one.
-2. Set the client to connect to `127.0.0.1` on port `44406`.
+1. Download the game client (see Downloads) and unzip it anywhere.
+2. Start the game with `main.exe`. It already connects to `127.0.0.1` on port `44406`, which is right when the server runs on the same PC.
 
 That's it for playing on the same PC as the server.
+
+### Client editor
+
+Use the Sephirot Core Client Editor to change the client without touching its files by hand:
+
+1. Download it (see Downloads) and start `SephirotCoreClientEditor.exe`. Nothing to install.
+2. On **Home**, pick the game client folder (the one with `main.exe`).
+3. **Connection & Identity**: the server IP and port the client connects to.
+4. **Client Settings**: window size, language, font and the other client options.
+
+Close the game before saving: it reads these files only when it starts.
 
 ## Playing from other PCs
 
@@ -48,9 +63,13 @@ The package is set to `127.0.0.1`, which only works on the server's own PC. For 
 - `Server\IGCData\MapServerInfo.xml`: every `<Server ... IP="...">` line.
 - `Server\2. ConnectServer\ServerList.xml`: every `<Server ... IP="...">` line.
 - `Server\1. DataServer\config.ini`: `ChatServerIP`.
-- The game client: the address it connects to.
+- The game client: the server IP, with the client editor (Connection & Identity).
 
 Then allow these TCP ports in Windows Firewall: 44406, 57900, 57912, 57914, 57915 and 57980. Restart the servers after any change.
+
+## Community
+
+Questions, bug reports and news: [Discord](https://discord.sephirotcore.com).
 
 ## Legal
 
