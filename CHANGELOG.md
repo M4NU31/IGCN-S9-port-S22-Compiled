@@ -2,6 +2,19 @@
 
 What changed in each release, newest first.
 
+## 2026-12-08
+
+### Fixed
+
+- Class evolution happens right away: after an evolution quest the character gets the new class, model and animation without logging out.
+- A new character no longer has the same skill in every slot of the skill bar.
+
+### Changed
+
+- Boss Battle Together can be entered 10 times a day (was once) and Imperial Fort 12 times.
+- The news ticker has 6 messages.
+- New season pass from December 1, 2026 to December 31, 2027.
+
 ## 2026-12-07: first release
 
 ### New

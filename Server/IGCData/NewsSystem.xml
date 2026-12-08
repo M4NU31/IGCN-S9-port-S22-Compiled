@@ -39,4 +39,28 @@
 		<Line Number="1" Text="Visit Our" />
 		<Line Number="2" Text="Fantastic Website" />
 	</News>
+
+	<News ID="2">
+		<Line Number="0" Text="Join our Discord" />
+		<Line Number="1" Text="for news and" />
+		<Line Number="2" Text="support" />
+	</News>
+
+	<News ID="3">
+		<Line Number="0" Text="Boss Battle Together" />
+		<Line Number="1" Text="Kill both bosses" />
+		<Line Number="2" Text="before time runs out!" />
+	</News>
+
+	<News ID="4">
+		<Line Number="0" Text="Blood Castle and" />
+		<Line Number="1" Text="Chaos Castle run on" />
+		<Line Number="2" Text="the Market server" />
+	</News>
+
+	<News ID="5">
+		<Line Number="0" Text="Play fair and" />
+		<Line Number="1" Text="have fun!" />
+		<Line Number="2" Text="Report bugs on Discord" />
+	</News>
 </NewsSystem>

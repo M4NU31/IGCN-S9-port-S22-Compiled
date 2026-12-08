@@ -62,10 +62,10 @@
 		<Event Type="0" Count="4" Name="Chaos Castle" />
 		<Event Type="1" Count="4" Name="Blood Castle" />
 		<Event Type="2" Count="4" Name="Devil's Square" />
-		<Event Type="3" Count="4" Name="Imperial Fort" />
+		<Event Type="3" Count="12" Name="Imperial Fort" />
 		<Event Type="5" Count="1" Name="Illusion Temple" />
 		<Event Type="6" Count="4" Name="Doppelganger" />
-		<Event Type="7" Count="1" Name="Boss Battle Together" />
+		<Event Type="7" Count="10" Name="Boss Battle Together" />
 		<Event Type="9" Count="4" Name="Labyrinth of Dimensions" />
 	</EntryDailyLimit>
 	

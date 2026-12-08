@@ -137,7 +137,8 @@
 		<Pass ID="40" StartDate="2026-08-06 08:30" EndDate="2026-09-03 08:30" />
 		<Pass ID="41" StartDate="2026-09-03 08:30" EndDate="2026-10-01 08:30" />
 		<Pass ID="42" StartDate="2026-10-01 08:30" EndDate="2026-10-29 08:30" />
-		<Pass ID="43" StartDate="2026-11-05 08:30" EndDate="2026-12-03 08:30" />
+		<Pass ID="43" StartDate="2026-11-05 08:30" EndDate="2026-12-01 08:30" />
+		<Pass ID="44" StartDate="2026-12-01 08:30" EndDate="2027-12-31 08:30" />
 	</PassInfo>
 	<ExpTable>
 		<Exp Level="1" Amount="100" />
