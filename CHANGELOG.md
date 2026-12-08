@@ -19,6 +19,7 @@ What changed in each release, newest first.
 - Blood Castle has its monsters again.
 - The Enter button of the event window no longer says the castle is full when it is empty.
 - Crywolf is now fully elemental, as in Season 22: every attacker, not only Balgass, has the element of the week. The element changes every Thursday.
+- Boss Battle Together: the bosses stay down after they are killed, so killing both ends the event with the result and the rewards instead of the failed notice.
 
 ### Fixed
 
