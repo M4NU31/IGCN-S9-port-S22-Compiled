@@ -387,9 +387,9 @@
 		<Item Cat="14" Index="432" Option1="4" Value1="700" Option2="0" Value2="0" Time="1800" /> <!-- Life Medicine -->
 		<Item Cat="14" Index="433" Option1="5" Value1="700" Option2="0" Value2="0" Time="1800" /> <!-- Mana Medicine -->
 		<Item Cat="14" Index="434" Option1="1" Value1="10" Option2="0" Value2="0" Time="1800" /> <!-- Speed medicine -->
-		<Item Cat="20" Index="389" Option1="164" Value1="300" Option2="0" Value2="0" Time="1800" />
-		<Item Cat="20" Index="390" Option1="165" Value1="300" Option2="0" Value2="0" Time="1800" />
-		<Item Cat="20" Index="391" Option1="166" Value1="50" Option2="0" Value2="0" Time="1800" />
+		<Item Cat="20" Index="389" Option1="4" Value1="300" Option2="0" Value2="0" Time="1800" />
+		<Item Cat="20" Index="390" Option1="5" Value1="300" Option2="0" Value2="0" Time="1800" />
+		<Item Cat="20" Index="391" Option1="71" Value1="50" Option2="0" Value2="0" Time="1800" />
 	</Section>
 	
 	<Section ID="85">
@@ -451,18 +451,18 @@
 	</Section>
 	
 	<Section ID="93">
-		<Item Cat="20" Index="384" Option1="163" Value1="20" Option2="0" Value2="0" Time="0" /> <!-- Contract of Gale -->
+		<Item Cat="20" Index="384" Option1="1" Value1="20" Option2="0" Value2="0" Time="0" /> <!-- Contract of Gale -->
 	</Section>
 	
 	<Section ID="94">
-		<Item Cat="20" Index="385" Option1="164" Value1="800" Option2="0" Value2="0" Time="0" /> <!-- Contract of Life -->
+		<Item Cat="20" Index="385" Option1="4" Value1="800" Option2="0" Value2="0" Time="0" /> <!-- Contract of Life -->
 	</Section>
 	
 	<Section ID="95">
-		<Item Cat="20" Index="386" Option1="165" Value1="800" Option2="0" Value2="0" Time="0" /> <!-- Contract of Mana -->
+		<Item Cat="20" Index="386" Option1="5" Value1="800" Option2="0" Value2="0" Time="0" /> <!-- Contract of Mana -->
 	</Section>
 	
 	<Section ID="96">
-		<Item Cat="20" Index="387" Option1="166" Value1="100" Option2="0" Value2="0" Time="0" /> <!-- Contract of Skill -->
+		<Item Cat="20" Index="387" Option1="71" Value1="100" Option2="0" Value2="0" Time="0" /> <!-- Contract of Skill -->
 	</Section>
 </ItemOptionManager>

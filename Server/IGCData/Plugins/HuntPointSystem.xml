@@ -94,7 +94,7 @@
 //
 -->
 
-<HuntPointSystem Enabled="1">
+<HuntPointSystem Enabled="0">
 	<General GSCodeActive="0,2,3,19" 
 	MonsterDivInactive="3" 
 	MonsterDivActive="10" 

@@ -2,6 +2,17 @@
 
 What changed in each release, newest first.
 
+## 2026-12-09
+
+### Fixed
+
+- Ruud skill beads, orbs and scrolls now work for every class, including the Elf's Dex Booster Bead.
+- Contract Stones and Contracts now apply their buff when you right-click them, and the MU Helper can use them both online and offline.
+- Only one Contract Stone buff can be active at a time, and a stone is only used up if its buff is applied.
+- Dex Booster's movement speed bonus no longer applies in towns (Lorencia, Noria, Devias). Outside towns the bonus works as before.
+- Each level-up gave the class HP and MP bonus twice. It is counted once now.
+- Event notices (the countdown before an event starts) appeared every second. They are announced once when the notice period opens, then once per minute.
+
 ## 2026-12-08
 
 ### Fixed
@@ -19,11 +30,10 @@ What changed in each release, newest first.
 
 ### New
 
-- Ready-to-play game client and the Sephirot Core Client Editor, a tool to set the server IP, window size and other client options without editing files (both on Google Drive, see the README).
+- Ready-to-play game client and the Sephirot Core Client Editor, a tool to set the server IP and other client options without editing files (both on Google Drive, see the README).
 - Friend chat rooms: you can open a chat window with your friends from the friend list.
 - Up to 4 inventory expansions (the default is 2).
 - Discord status: your character, level, resets and map can show in Discord.
-- Windowed mode at any resolution you choose, no longer stuck at 800x600.
 - New GM commands to set a character's zen, ruud, level, master level and stats.
 
 ### Events
@@ -49,6 +59,5 @@ What changed in each release, newest first.
 
 ### Known issues
 
-- Full screen mode crashes the game; use windowed mode.
 - Arca and BattleCore servers are not set up.
 - The chaos machine may show the wrong items.

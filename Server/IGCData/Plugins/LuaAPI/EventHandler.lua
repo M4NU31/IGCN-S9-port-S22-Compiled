@@ -66,11 +66,21 @@ local endHandlers = {}     -- Event end handlers
 -- Dispatchers
 ------------------------------------------------------------------
 
+-- The scheduler reports a notice on every second of the notice period (its events use
+-- second precision). Announce once when the period opens, then once per whole minute.
+local noticeAnnounced = {}  -- eventType -> true once the period has been announced
+
 -- Dispatch event notice (called before event starts)
 -- Arguments:
 --   eventType - The event type ID
 --   timeRemaining - Seconds until event starts
 function EventHandlers.OnEventNotice(eventType, timeRemaining)
+	if noticeAnnounced[eventType] and timeRemaining % 60 ~= 0 then
+		return
+	end
+
+	noticeAnnounced[eventType] = true
+
 	local handler = noticeHandlers[eventType]
 	if handler then
 		handler(timeRemaining)
@@ -79,6 +89,8 @@ end
 
 -- Dispatch event start
 function EventHandlers.OnEventStart(eventType)
+	noticeAnnounced[eventType] = nil
+
 	local handler = startHandlers[eventType]
 	if handler then
 		handler()
