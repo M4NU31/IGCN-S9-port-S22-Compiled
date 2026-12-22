@@ -1,0 +1,4 @@
+
+; Links the game account with Discord. Get a code in Discord with /vincular, then type it here with your character.
+; Needs IGC.DiscordBot running and DiscordLink.ini next to the GameServer. usage: /discord <code>
+DiscordLinkCMD				= /discord
