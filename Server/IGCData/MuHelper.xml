@@ -138,11 +138,11 @@
 	<HelperPlus Enable="1" ReqMoney="0" MinVipLevel="-1">
 		<HuntAreas>
 			<Area Index="0" MoveReqIndex="49" Name="Debenter" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="1" MoveReqIndex="49" Name="Uruk Montain" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="1" MoveReqIndex="49" Name="Uruk Mountain" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="2" MoveReqIndex="49" Name="Nars" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="3" MoveReqIndex="50" Name="Ferea" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="4" MoveReqIndex="51" Name="Nixies Lake" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="5" MoveReqIndex="66" Name="Old Kethotum" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="5" MoveReqIndex="66" Name="Kethotum" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="6" MoveReqIndex="52" Name="Deep Dungeon 1" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="7" MoveReqIndex="53" Name="Deep Dungeon 2" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="8" MoveReqIndex="54" Name="Deep Dungeon 3" ElementalMonsterArea="1" Zoning="1" />
@@ -154,21 +154,21 @@
 			<Area Index="14" MoveReqIndex="59" Name="Abyss of Atlans 1" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="15" MoveReqIndex="60" Name="Abyss of Atlans 2" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="16" MoveReqIndex="61" Name="Abyss of Atlans 3" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="17" MoveReqIndex="62" Name="Scorched Canyon (Bottom)" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="18" MoveReqIndex="62" Name="Scorched Canyon (Upper)" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="19" MoveReqIndex="63" Name="Crimson Icarus" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="20" MoveReqIndex="64" Name="Arnil Temple" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="21" MoveReqIndex="65" Name="Ashy Aida" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="22" MoveReqIndex="67" Name="Burning Kethotum" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="23" MoveReqIndex="68" Name="Kanturu Underground" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="17" MoveReqIndex="62" Name="Scorched Canyon (lower)" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="18" MoveReqIndex="62" Name="Scorched Canyon (upper)" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="19" MoveReqIndex="63" Name="Red Smoke Icarus" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="20" MoveReqIndex="64" Name="Arenil Temple" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="21" MoveReqIndex="65" Name="Ashen Aida" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="22" MoveReqIndex="67" Name="Blaze Kethotum" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="23" MoveReqIndex="68" Name="Kanturu Undergrounds" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="24" MoveReqIndex="69" Name="Ignis Volcano" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="25" MoveReqIndex="70" Name="Bloody Tarkan" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="26" MoveReqIndex="71" Name="Tormenta Island" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="27" MoveReqIndex="72" Name="Twisted Karutan" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="28" MoveReqIndex="73" Name="Cardamahal Underground Temple" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="29" MoveReqIndex="74" Name="Swammp of Destruction Karutan" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="29" MoveReqIndex="74" Name="Swamp of Destruction" ElementalMonsterArea="1" Zoning="1" />
 			<Area Index="30" MoveReqIndex="75" Name="Aquila's Temple" ElementalMonsterArea="1" Zoning="1" />
-			<Area Index="31" MoveReqIndex="76" Name="Raklion of Oblivion" ElementalMonsterArea="1" Zoning="1" />
+			<Area Index="31" MoveReqIndex="76" Name="Forgotten Raklion" ElementalMonsterArea="1" Zoning="1" />
 		</HuntAreas>
 		<HuntAreaInfo UseSafeZoneGate="1">
 			<Area ID="0" Index="0" MapNumber="95" Type="0" Element="1" StartX="180" StartY="87" EndX="206" EndY="107" BuffX="50" BuffY="80" HuntEntranceX="198" HuntEntranceY="75" HuntStartX="190" HuntStartY="98" ChannelChangeX="20" ChannelChangeY="104" HuntZoneGate="436" SafeZoneGate="417" />
@@ -451,16 +451,16 @@
 			<Area ID="277" Index="25" MapNumber="140" Type="1" Element="3" StartX="66" StartY="97" EndX="87" EndY="120" BuffX="139" BuffY="59" HuntEntranceX="90" HuntEntranceY="109" HuntStartX="77" HuntStartY="109" ChannelChangeX="140" ChannelChangeY="60" HuntZoneGate="684" SafeZoneGate="684" />
 			<Area ID="278" Index="25" MapNumber="140" Type="1" Element="4" StartX="11" StartY="211" EndX="31" EndY="230" BuffX="154" BuffY="162" HuntEntranceX="35" HuntEntranceY="214" HuntStartX="21" HuntStartY="221" ChannelChangeX="153" ChannelChangeY="162" HuntZoneGate="684" SafeZoneGate="684" />
 			<Area ID="279" Index="25" MapNumber="140" Type="1" Element="5" StartX="231" StartY="20" EndX="247" EndY="35" BuffX="157" BuffY="39" HuntEntranceX="224" HuntEntranceY="27" HuntStartX="239" HuntStartY="27" ChannelChangeX="158" ChannelChangeY="40" HuntZoneGate="684" SafeZoneGate="684" />
-			<Area ID="280" Index="26" MapNumber="141" Type="0" Element="1" StartX="179" StartY="218" EndX="197" EndY="236" BuffX="157" BuffY="99" HuntEntranceX="194" HuntEntranceY="214" HuntStartX="187" HuntStartY="227" ChannelChangeX="159" ChannelChangeY="100" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="281" Index="26" MapNumber="141" Type="0" Element="2" StartX="35" StartY="215" EndX="55" EndY="233" BuffX="160" BuffY="142" HuntEntranceX="59" HuntEntranceY="225" HuntStartX="44" HuntStartY="223" ChannelChangeX="160" ChannelChangeY="140" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="282" Index="26" MapNumber="141" Type="0" Element="3" StartX="152" StartY="34" EndX="171" EndY="51" BuffX="95" BuffY="125" HuntEntranceX="147" HuntEntranceY="38" HuntStartX="162" HuntStartY="42" ChannelChangeX="95" ChannelChangeY="128" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="283" Index="26" MapNumber="141" Type="0" Element="4" StartX="207" StartY="103" EndX="227" EndY="122" BuffX="116" BuffY="87" HuntEntranceX="231" HuntEntranceY="115" HuntStartX="216" HuntStartY="111" ChannelChangeX="117" ChannelChangeY="86" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="284" Index="26" MapNumber="141" Type="0" Element="5" StartX="18" StartY="32" EndX="36" EndY="54" BuffX="123" BuffY="154" HuntEntranceX="36" HuntEntranceY="49" HuntStartX="27" HuntStartY="43" ChannelChangeX="125" ChannelChangeY="154" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="285" Index="26" MapNumber="141" Type="1" Element="1" StartX="194" StartY="173" EndX="211" EndY="191" BuffX="157" BuffY="99" HuntEntranceX="191" HuntEntranceY="189" HuntStartX="205" HuntStartY="181" ChannelChangeX="159" ChannelChangeY="100" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="286" Index="26" MapNumber="141" Type="1" Element="2" StartX="73" StartY="234" EndX="97" EndY="250" BuffX="160" BuffY="142" HuntEntranceX="90" HuntEntranceY="233" HuntStartX="84" HuntStartY="242" ChannelChangeX="160" ChannelChangeY="140" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="287" Index="26" MapNumber="141" Type="1" Element="3" StartX="125" StartY="4" EndX="143" EndY="20" BuffX="95" BuffY="125" HuntEntranceX="123" HuntEntranceY="22" HuntStartX="136" HuntStartY="11" ChannelChangeX="95" ChannelChangeY="128" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="288" Index="26" MapNumber="141" Type="1" Element="4" StartX="233" StartY="78" EndX="249" EndY="94" BuffX="116" BuffY="87" HuntEntranceX="236" HuntEntranceY="76" HuntStartX="242" HuntStartY="86" ChannelChangeX="117" ChannelChangeY="86" HuntZoneGate="694" SafeZoneGate="694" />
-			<Area ID="289" Index="26" MapNumber="141" Type="1" Element="5" StartX="3" StartY="68" EndX="17" EndY="88" BuffX="123" BuffY="154" HuntEntranceX="19" HuntEntranceY="67" HuntStartX="9" HuntStartY="80" ChannelChangeX="125" ChannelChangeY="154" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="280" Index="26" MapNumber="141" Type="0" Element="1" StartX="181" StartY="219" EndX="195" EndY="234" BuffX="157" BuffY="99" HuntEntranceX="197" HuntEntranceY="211" HuntStartX="187" HuntStartY="227" ChannelChangeX="159" ChannelChangeY="100" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="281" Index="26" MapNumber="141" Type="0" Element="2" StartX="35" StartY="215" EndX="55" EndY="233" BuffX="160" BuffY="142" HuntEntranceX="64" HuntEntranceY="224" HuntStartX="44" HuntStartY="223" ChannelChangeX="160" ChannelChangeY="140" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="282" Index="26" MapNumber="141" Type="0" Element="3" StartX="154" StartY="35" EndX="168" EndY="48" BuffX="95" BuffY="125" HuntEntranceX="145" HuntEntranceY="33" HuntStartX="162" HuntStartY="42" ChannelChangeX="95" ChannelChangeY="128" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="283" Index="26" MapNumber="141" Type="0" Element="4" StartX="209" StartY="104" EndX="225" EndY="122" BuffX="116" BuffY="87" HuntEntranceX="236" HuntEntranceY="113" HuntStartX="216" HuntStartY="111" ChannelChangeX="117" ChannelChangeY="86" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="284" Index="26" MapNumber="141" Type="0" Element="5" StartX="18" StartY="32" EndX="34" EndY="50" BuffX="123" BuffY="154" HuntEntranceX="42" HuntEntranceY="52" HuntStartX="27" HuntStartY="43" ChannelChangeX="125" ChannelChangeY="154" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="285" Index="26" MapNumber="141" Type="1" Element="1" StartX="197" StartY="174" EndX="211" EndY="191" BuffX="157" BuffY="99" HuntEntranceX="188" HuntEntranceY="190" HuntStartX="205" HuntStartY="181" ChannelChangeX="159" ChannelChangeY="100" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="286" Index="26" MapNumber="141" Type="1" Element="2" StartX="73" StartY="236" EndX="97" EndY="250" BuffX="160" BuffY="142" HuntEntranceX="92" HuntEntranceY="225" HuntStartX="84" HuntStartY="242" ChannelChangeX="160" ChannelChangeY="140" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="287" Index="26" MapNumber="141" Type="1" Element="3" StartX="126" StartY="6" EndX="142" EndY="18" BuffX="95" BuffY="125" HuntEntranceX="120" HuntEntranceY="23" HuntStartX="136" HuntStartY="11" ChannelChangeX="95" ChannelChangeY="128" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="288" Index="26" MapNumber="141" Type="1" Element="4" StartX="234" StartY="80" EndX="248" EndY="94" BuffX="116" BuffY="87" HuntEntranceX="227" HuntEntranceY="73" HuntStartX="242" HuntStartY="86" ChannelChangeX="117" ChannelChangeY="86" HuntZoneGate="694" SafeZoneGate="694" />
+			<Area ID="289" Index="26" MapNumber="141" Type="1" Element="5" StartX="3" StartY="68" EndX="16" EndY="86" BuffX="123" BuffY="154" HuntEntranceX="24" HuntEntranceY="68" HuntStartX="9" HuntStartY="80" ChannelChangeX="125" ChannelChangeY="154" HuntZoneGate="694" SafeZoneGate="694" />
 			<Area ID="290" Index="27" MapNumber="142" Type="0" Element="1" StartX="231" StartY="83" EndX="248" EndY="101" BuffX="156" BuffY="132" HuntEntranceX="227" HuntEntranceY="97" HuntStartX="241" HuntStartY="91" ChannelChangeX="153" ChannelChangeY="132" HuntZoneGate="699" SafeZoneGate="699" />
 			<Area ID="291" Index="27" MapNumber="142" Type="0" Element="2" StartX="225" StartY="149" EndX="240" EndY="175" BuffX="129" BuffY="159" HuntEntranceX="221" HuntEntranceY="174" HuntStartX="235" HuntStartY="158" ChannelChangeX="126" ChannelChangeY="155" HuntZoneGate="699" SafeZoneGate="699" />
 			<Area ID="292" Index="27" MapNumber="142" Type="0" Element="3" StartX="154" StartY="13" EndX="169" EndY="32" BuffX="143" BuffY="100" HuntEntranceX="158" HuntEntranceY="34" HuntStartX="163" HuntStartY="21" ChannelChangeX="142" ChannelChangeY="106" HuntZoneGate="699" SafeZoneGate="699" />
@@ -500,16 +500,17 @@
 			<Area ID="326" Index="30" MapNumber="145" Type="1" Element="2" StartX="4" StartY="136" EndX="25" EndY="158" BuffX="117" BuffY="142" HuntEntranceX="24" HuntEntranceY="145" HuntStartX="15" HuntStartY="146" ChannelChangeX="119" ChannelChangeY="143" HuntZoneGate="718" SafeZoneGate="718" />
 			<Area ID="327" Index="30" MapNumber="145" Type="1" Element="3" StartX="100" StartY="228" EndX="119" EndY="245" BuffX="133" BuffY="157" HuntEntranceX="109" HuntEntranceY="225" HuntStartX="109" HuntStartY="236" ChannelChangeX="134" ChannelChangeY="155" HuntZoneGate="718" SafeZoneGate="718" />
 			<Area ID="328" Index="30" MapNumber="145" Type="1" Element="4" StartX="229" StartY="149" EndX="245" EndY="167" BuffX="145" BuffY="142" HuntEntranceX="223" HuntEntranceY="157" HuntStartX="236" HuntStartY="158" ChannelChangeX="143" ChannelChangeY="143" HuntZoneGate="718" SafeZoneGate="718" />
-			<Area ID="329" Index="30" MapNumber="145" Type="1" Element="5" StartX="141" StartY="9" EndX="157" EndY="26" BuffX="146" BuffY="91" HuntEntranceX="150" HuntEntranceY="28" HuntStartX="149" HuntStartY="19" ChannelChangeX="145" ChannelChangeY="93" HuntZoneGate="718" SafeZoneGate="718" />			<Area ID="329" Index="30" MapNumber="145" Type="0" Element="1" StartX="175" StartY="189" EndX="189" EndY="204" BuffX="125" BuffY="160" HuntEntranceX="168" HuntEntranceY="193" HuntStartX="182" HuntStartY="196" ChannelChangeX="125" ChannelChangeY="160" HuntZoneGate="734" SafeZoneGate="734" />
-			<Area ID="330" Index="30" MapNumber="145" Type="0" Element="2" StartX="225" StartY="8" EndX="244" EndY="27" BuffX="134" BuffY="63" HuntEntranceX="224" HuntEntranceY="33" HuntStartX="234" HuntStartY="18" ChannelChangeX="132" ChannelChangeY="60" HuntZoneGate="728" SafeZoneGate="728" />
-			<Area ID="331" Index="30" MapNumber="145" Type="0" Element="3" StartX="213" StartY="109" EndX="231" EndY="127" BuffX="138" BuffY="137" HuntEntranceX="213" HuntEntranceY="134" HuntStartX="222" HuntStartY="118" ChannelChangeX="134" ChannelChangeY="137" HuntZoneGate="734" SafeZoneGate="734" />
-			<Area ID="332" Index="30" MapNumber="145" Type="0" Element="4" StartX="22" StartY="91" EndX="41" EndY="109" BuffX="117" BuffY="136" HuntEntranceX="46" HuntEntranceY="113" HuntStartX="31" HuntStartY="100" ChannelChangeX="121" ChannelChangeY="136" HuntZoneGate="734" SafeZoneGate="734" />
-			<Area ID="333" Index="30" MapNumber="145" Type="0" Element="5" StartX="30" StartY="4" EndX="47" EndY="22" BuffX="115" BuffY="61" HuntEntranceX="36" HuntEntranceY="32" HuntStartX="37" HuntStartY="14" ChannelChangeX="118" ChannelChangeY="60" HuntZoneGate="728" SafeZoneGate="728" />
-			<Area ID="334" Index="30" MapNumber="145" Type="1" Element="1" StartX="168" StartY="223" EndX="184" EndY="242" BuffX="125" BuffY="160" HuntEntranceX="177" HuntEntranceY="218" HuntStartX="176" HuntStartY="231" ChannelChangeX="126" ChannelChangeY="158" HuntZoneGate="734" SafeZoneGate="734" />
-			<Area ID="335" Index="30" MapNumber="145" Type="1" Element="2" StartX="219" StartY="77" EndX="238" EndY="97" BuffX="134" BuffY="63" HuntEntranceX="223" HuntEntranceY="68" HuntStartX="227" HuntStartY="85" ChannelChangeX="131" ChannelChangeY="62" HuntZoneGate="728" SafeZoneGate="728" />
-			<Area ID="336" Index="30" MapNumber="145" Type="1" Element="3" StartX="224" StartY="176" EndX="243" EndY="193" BuffX="138" BuffY="137" HuntEntranceX="225" HuntEntranceY="170" HuntStartX="232" HuntStartY="184" ChannelChangeX="135" ChannelChangeY="137" HuntZoneGate="734" SafeZoneGate="734" />
-			<Area ID="337" Index="30" MapNumber="145" Type="1" Element="4" StartX="13" StartY="171" EndX="32" EndY="191" BuffX="117" BuffY="136" HuntEntranceX="36" HuntEntranceY="165" HuntStartX="23" HuntStartY="180" ChannelChangeX="122" ChannelChangeY="136" HuntZoneGate="734" SafeZoneGate="734" />
-			<Area ID="338" Index="30" MapNumber="145" Type="1" Element="5" StartX="51" StartY="60" EndX="69" EndY="76" BuffX="115" BuffY="61" HuntEntranceX="62" HuntEntranceY="54" HuntStartX="60" HuntStartY="67" ChannelChangeX="117" ChannelChangeY="61" HuntZoneGate="728" SafeZoneGate="728" />
+			<Area ID="329" Index="30" MapNumber="145" Type="1" Element="5" StartX="141" StartY="9" EndX="157" EndY="26" BuffX="146" BuffY="91" HuntEntranceX="150" HuntEntranceY="28" HuntStartX="149" HuntStartY="19" ChannelChangeX="145" ChannelChangeY="93" HuntZoneGate="718" SafeZoneGate="718" />
+			<Area ID="330" Index="31" MapNumber="146" Type="0" Element="1" StartX="175" StartY="189" EndX="189" EndY="204" BuffX="125" BuffY="160" HuntEntranceX="168" HuntEntranceY="193" HuntStartX="182" HuntStartY="196" ChannelChangeX="125" ChannelChangeY="158" HuntZoneGate="734" SafeZoneGate="734" />
+			<Area ID="331" Index="31" MapNumber="146" Type="0" Element="2" StartX="225" StartY="8" EndX="244" EndY="27" BuffX="134" BuffY="63" HuntEntranceX="224" HuntEntranceY="33" HuntStartX="234" HuntStartY="18" ChannelChangeX="132" ChannelChangeY="60" HuntZoneGate="728" SafeZoneGate="728" />
+			<Area ID="332" Index="31" MapNumber="146" Type="0" Element="3" StartX="213" StartY="109" EndX="231" EndY="127" BuffX="138" BuffY="137" HuntEntranceX="213" HuntEntranceY="134" HuntStartX="222" HuntStartY="118" ChannelChangeX="134" ChannelChangeY="137" HuntZoneGate="734" SafeZoneGate="734" />
+			<Area ID="333" Index="31" MapNumber="146" Type="0" Element="4" StartX="22" StartY="91" EndX="41" EndY="109" BuffX="117" BuffY="136" HuntEntranceX="46" HuntEntranceY="113" HuntStartX="31" HuntStartY="100" ChannelChangeX="121" ChannelChangeY="136" HuntZoneGate="734" SafeZoneGate="734" />
+			<Area ID="334" Index="31" MapNumber="146" Type="0" Element="5" StartX="30" StartY="4" EndX="47" EndY="22" BuffX="115" BuffY="61" HuntEntranceX="36" HuntEntranceY="32" HuntStartX="37" HuntStartY="14" ChannelChangeX="118" ChannelChangeY="60" HuntZoneGate="728" SafeZoneGate="728" />
+			<Area ID="335" Index="31" MapNumber="146" Type="1" Element="1" StartX="168" StartY="223" EndX="184" EndY="242" BuffX="125" BuffY="160" HuntEntranceX="177" HuntEntranceY="218" HuntStartX="176" HuntStartY="231" ChannelChangeX="126" ChannelChangeY="158" HuntZoneGate="734" SafeZoneGate="734" />
+			<Area ID="336" Index="31" MapNumber="146" Type="1" Element="2" StartX="219" StartY="77" EndX="238" EndY="97" BuffX="134" BuffY="63" HuntEntranceX="223" HuntEntranceY="68" HuntStartX="227" HuntStartY="85" ChannelChangeX="131" ChannelChangeY="62" HuntZoneGate="728" SafeZoneGate="728" />
+			<Area ID="337" Index="31" MapNumber="146" Type="1" Element="3" StartX="224" StartY="176" EndX="243" EndY="193" BuffX="138" BuffY="137" HuntEntranceX="225" HuntEntranceY="170" HuntStartX="232" HuntStartY="184" ChannelChangeX="135" ChannelChangeY="137" HuntZoneGate="734" SafeZoneGate="734" />
+			<Area ID="338" Index="31" MapNumber="146" Type="1" Element="4" StartX="13" StartY="171" EndX="32" EndY="191" BuffX="117" BuffY="136" HuntEntranceX="36" HuntEntranceY="165" HuntStartX="23" HuntStartY="180" ChannelChangeX="122" ChannelChangeY="136" HuntZoneGate="734" SafeZoneGate="734" />
+			<Area ID="339" Index="31" MapNumber="146" Type="1" Element="5" StartX="51" StartY="60" EndX="69" EndY="76" BuffX="115" BuffY="61" HuntEntranceX="62" HuntEntranceY="54" HuntStartX="60" HuntStartY="67" ChannelChangeX="117" ChannelChangeY="61" HuntZoneGate="728" SafeZoneGate="728" />
 		</HuntAreaInfo>
 	</HelperPlus>
 </MuHelper>

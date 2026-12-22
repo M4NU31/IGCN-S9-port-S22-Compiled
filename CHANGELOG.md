@@ -2,6 +2,43 @@
 
 What changed in each release, newest first.
 
+## 2026-12-22
+
+### New
+
+- Link your game account to Discord: use `/vincular` in the Discord server to get a code, then type `/discord <code>` in the game. Your Discord nickname is then set to your character, with its level and resets.
+- Discord commands for linked players: `/micuenta`, `/personaje`, `/personaje-principal` and `/desvincular`.
+- Elite monsters with their own drops in Ignis, Swamp of Destruction, Aquila's Temple and Kardamahal Underground Temple.
+- Muun 380 (Gun Crusher) is available.
+- `/reset` is enabled from level 400, for a fixed cost of 1,000,000 zen.
+
+### Changed
+
+- Trophies of Battle reward lists rebalanced.
+- Moss Merchant rates rebalanced: the boxes give more mid-tier rewards.
+- Monsters that were stuck inside walls were moved to the nearest open ground.
+- MU Helper Plus hunt areas match the client: a duplicate area that was skipped now loads, and the zone names are fixed.
+- Sword Blow requires Fire Blow, and the Slayer agility stat limits match the client.
+- Atlans and Kanturu Ruins have no minimum level to enter.
+- The level-based warp list adds Debenter, Urk Mountain and Nars. The Ice Wind Valley event is enabled.
+- Moving between map servers takes about 1 second instead of 5.
+- Shop prices shown now match what is charged.
+- Arca Battle test: the war can start with 1 guild member (was 10).
+
+### Fixed
+
+- Dark Lord, Magic Gladiator, Rage Fighter and Grow Lancer keep their skill tree after changing map.
+- Chaos Castle and Blood Castle countdown messages appear once, not twice.
+- The server could freeze and logins time out when several game servers connected at the same time.
+- Restore-item lists are saved for characters that did not have a saved row yet.
+- New characters see their names until their options are saved.
+- The Trophies of Battle combination no longer freezes the window.
+- Mana on the bar is refilled correctly after a level-up during a skill.
+- The Premium Pass status shows right away instead of at the next login.
+- Trading with the AC_Trader bot no longer leaves the trade open.
+- The Gens reward message only appears when you can claim a reward.
+- Fixed rare crashes with empty chaos boxes and out-of-range settings.
+
 ## 2026-12-09
 
 ### Fixed

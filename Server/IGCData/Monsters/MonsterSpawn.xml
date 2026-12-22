@@ -43,7 +43,7 @@
 		<Spot Type="1" Description="Multi-Spawn">
 			<!--(0) Bull Fighter [Lv.6]-->
 			<Spawn Index="0" Distance="30" StartX="135" StartY="20" EndX="240" EndY="88" Dir="-1" Count="45" />
-			<Spawn Index="0" Distance="5" StartX="179" StartY="55" EndX="180" EndY="56" Dir="-1" Count="5" />
+			<Spawn Index="0" Distance="5" StartX="148" StartY="71" EndX="148" EndY="71" Dir="-1" Count="15" />
 			<!--(1) Hound [Lv.9]-->
 			<Spawn Index="1" Distance="30" StartX="8" StartY="11" EndX="94" EndY="244" Dir="-1" Count="45" />
 			<Spawn Index="1" Distance="5" StartX="63" StartY="195" EndX="64" EndY="196" Dir="-1" Count="5" />
@@ -166,13 +166,13 @@
 			<!--(17) Cyclops [Lv.28]-->
 			<Spawn Index="17" Distance="5" StartX="51" StartY="233" EndX="51" EndY="233" Dir="-1" Count="5" />
 			<!--(34) Cursed Wizard [Lv.54]-->
-			<Spawn Index="34" Distance="5" StartX="212" StartY="138" EndX="212" EndY="138" Dir="-1" Count="5" />
+			<Spawn Index="34" Distance="5" StartX="209" StartY="145" EndX="209" EndY="145" Dir="-1" Count="5" />
 			<!--(36) Shadow [Lv.47]-->
-			<Spawn Index="36" Distance="5" StartX="211" StartY="96" EndX="211" EndY="96" Dir="-1" Count="5" />
+			<Spawn Index="36" Distance="5" StartX="211" StartY="92" EndX="211" EndY="92" Dir="-1" Count="5" />
 			<!--(37) Devil [Lv.60]-->
-			<Spawn Index="37" Distance="5" StartX="162" StartY="106" EndX="162" EndY="106" Dir="-1" Count="5" />
+			<Spawn Index="37" Distance="5" StartX="162" StartY="102" EndX="162" EndY="102" Dir="-1" Count="5" />
 			<!--(39) Poison Shadow [Lv.50]-->
-			<Spawn Index="39" Distance="5" StartX="201" StartY="35" EndX="201" EndY="35" Dir="-1" Count="5" />
+			<Spawn Index="39" Distance="5" StartX="200" StartY="31" EndX="200" EndY="31" Dir="-1" Count="5" />
 			<!--(40) Death Knight [Lv.62]-->
 			<Spawn Index="40" Distance="5" StartX="162" StartY="28" EndX="162" EndY="28" Dir="-1" Count="5" />
 			<!--(41) Death Cow [Lv.57]-->
@@ -7847,13 +7847,13 @@
 			<Spawn Index="786" Distance="3" StartX="106" StartY="241" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="95" StartY="239" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="37" StartY="192" Dir="-1" Element="1" />
-			<Spawn Index="786" Distance="3" StartX="33" StartY="193" Dir="-1" Element="1" />
+			<Spawn Index="786" Distance="3" StartX="35" StartY="189" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="20" StartY="163" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="38" StartY="171" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="45" StartY="169" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="48" StartY="183" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="53" StartY="192" Dir="-1" Element="1" />
-			<Spawn Index="786" Distance="3" StartX="66" StartY="180" Dir="-1" Element="1" />
+			<Spawn Index="786" Distance="3" StartX="70" StartY="181" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="52" StartY="215" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="59" StartY="222" Dir="-1" Element="1" />
 			<Spawn Index="786" Distance="3" StartX="66" StartY="219" Dir="-1" Element="1" />
@@ -7870,7 +7870,7 @@
 			<Spawn Index="786" Distance="3" StartX="192" StartY="182" Dir="-1" Element="4" />
 			<Spawn Index="786" Distance="3" StartX="197" StartY="186" Dir="-1" Element="4" />
 			<Spawn Index="786" Distance="3" StartX="203" StartY="190" Dir="-1" Element="4" />
-			<Spawn Index="786" Distance="3" StartX="202" StartY="197" Dir="-1" Element="4" />
+			<Spawn Index="786" Distance="3" StartX="205" StartY="194" Dir="-1" Element="4" />
 			<Spawn Index="786" Distance="3" StartX="197" StartY="200" Dir="-1" Element="4" />
 			<Spawn Index="786" Distance="8" StartX="192" StartY="200" Dir="-1" Element="4" />
 			<Spawn Index="786" Distance="3" StartX="188" StartY="196" Dir="-1" Element="4" />
@@ -7896,7 +7896,7 @@
 			<Spawn Index="786" Distance="3" StartX="230" StartY="65" Dir="-1" Element="2" />
 			<Spawn Index="786" Distance="3" StartX="241" StartY="63" Dir="-1" Element="2" />
 			<Spawn Index="786" Distance="3" StartX="178" StartY="63" Dir="-1" Element="5" />
-			<Spawn Index="786" Distance="3" StartX="168" StartY="60" Dir="-1" Element="5" />
+			<Spawn Index="786" Distance="3" StartX="166" StartY="64" Dir="-1" Element="5" />
 			<Spawn Index="786" Distance="3" StartX="165" StartY="55" Dir="-1" Element="5" />
 			<Spawn Index="786" Distance="3" StartX="160" StartY="51" Dir="-1" Element="5" />
 			<Spawn Index="786" Distance="3" StartX="131" StartY="68" Dir="-1" Element="5" />
@@ -7937,7 +7937,7 @@
 			<Spawn Index="787" Distance="3" StartX="212" StartY="121" Dir="-1" Element="2" />
 			<Spawn Index="787" Distance="3" StartX="193" StartY="76" Dir="-1" Element="2" />
 			<Spawn Index="787" Distance="3" StartX="192" StartY="65" Dir="-1" Element="2" />
-			<Spawn Index="787" Distance="3" StartX="201" StartY="135" Dir="-1" Element="2" />
+			<Spawn Index="787" Distance="3" StartX="197" StartY="132" Dir="-1" Element="2" />
 			<Spawn Index="787" Distance="3" StartX="197" StartY="138" Dir="-1" Element="2" />
 			<Spawn Index="787" Distance="3" StartX="220" StartY="128" Dir="-1" Element="2" />
 			<Spawn Index="787" Distance="3" StartX="177" StartY="80" Dir="-1" Element="2" />
@@ -7952,12 +7952,12 @@
 			<Spawn Index="787" Distance="3" StartX="66" StartY="50" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="65" StartY="79" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="43" StartY="73" Dir="-1" Element="3" />
-			<Spawn Index="787" Distance="3" StartX="37" StartY="77" Dir="-1" Element="3" />
+			<Spawn Index="787" Distance="3" StartX="34" StartY="74" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="37" StartY="71" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="33" StartY="77" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="32" StartY="65" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="31" StartY="58" Dir="-1" Element="3" />
-			<Spawn Index="787" Distance="3" StartX="35" StartY="51" Dir="-1" Element="3" />
+			<Spawn Index="787" Distance="3" StartX="32" StartY="54" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="35" StartY="48" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="42" StartY="25" Dir="-1" Element="3" />
 			<Spawn Index="787" Distance="3" StartX="45" StartY="27" Dir="-1" Element="3" />
@@ -11017,7 +11017,7 @@
 			<Spawn Index="896" Distance="30" StartX="61" StartY="19" Dir="-1" Element="4" />
 			<Spawn Index="896" Distance="30" StartX="60" StartY="17" Dir="-1" Element="4" />
 			<Spawn Index="896" Distance="30" StartX="58" StartY="15" Dir="-1" Element="4" />
-			<Spawn Index="896" Distance="30" StartX="100" StartY="176" Dir="-1" Element="5" />
+			<Spawn Index="896" Distance="30" StartX="103" StartY="173" Dir="-1" Element="5" />
 			<Spawn Index="896" Distance="30" StartX="102" StartY="173" Dir="-1" Element="5" />
 			<Spawn Index="896" Distance="30" StartX="99" StartY="171" Dir="-1" Element="5" />
 			<Spawn Index="896" Distance="30" StartX="105" StartY="169" Dir="-1" Element="5" />
@@ -11612,129 +11612,129 @@
 	<Map Number="138" Name="Volcano Ignis">
 		<Spot Type="4" Description="Single Point Elemental Monsters">
 			<!--(911) Magma Gladiator [Lv.750]-->
-			<Spawn Index="911" Distance="30" StartX="104" StartY="84" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="108" StartY="79" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="108" StartY="82" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="106" StartY="87" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="110" StartY="80" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="105" StartY="28" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="112" StartY="32" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="116" StartY="43" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="98" StartY="19" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="101" StartY="23" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="104" StartY="21" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="98" StartY="22" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="134" StartY="34" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="128" StartY="38" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="140" StartY="51" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="141" StartY="70" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="146" StartY="73" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="151" StartY="60" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="145" StartY="77" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="145" StartY="77" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="144" StartY="78" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="151" StartY="77" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="177" StartY="117" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="184" StartY="123" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="182" StartY="121" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="174" StartY="123" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="182" StartY="128" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="174" StartY="93" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="181" StartY="90" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="189" StartY="89" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="179" StartY="94" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="194" StartY="86" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="170" StartY="90" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="195" StartY="100" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="199" StartY="95" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="199" StartY="101" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="191" StartY="110" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="61" StartY="153" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="65" StartY="155" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="60" StartY="158" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="58" StartY="165" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="63" StartY="162" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="182" StartY="102" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="56" StartY="154" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="72" StartY="150" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="56" StartY="157" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="53" StartY="162" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="56" StartY="157" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="194" StartY="174" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="197" StartY="174" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="197" StartY="180" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="190" StartY="177" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="168" StartY="224" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="194" StartY="172" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="175" StartY="224" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="172" StartY="225" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="172" StartY="229" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="165" StartY="228" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="170" StartY="227" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="166" StartY="175" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="171" StartY="176" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="167" StartY="179" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="165" StartY="187" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="156" StartY="189" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="175" StartY="226" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="175" StartY="226" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="175" StartY="226" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="173" StartY="168" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="175" StartY="172" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="174" StartY="171" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="171" StartY="193" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="142" StartY="189" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="169" StartY="196" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="78" StartY="116" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="81" StartY="114" Dir="-1" Element="6" />
 			<Spawn Index="911" Distance="30" StartX="83" StartY="119" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="139" StartY="172" Dir="-1" Element="6" />
-			<Spawn Index="911" Distance="30" StartX="135" StartY="179" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="132" StartY="168" Dir="-1" Element="6" />
+			<Spawn Index="911" Distance="30" StartX="139" StartY="185" Dir="-1" Element="6" />
 			<!--(912) Magma Hook [Lv.750]-->
 			<Spawn Index="912" Distance="30" StartX="101" StartY="62" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="114" StartY="64" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="119" StartY="64" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="126" StartY="75" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="119" StartY="84" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="125" StartY="88" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="135" StartY="55" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="127" StartY="62" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="127" StartY="57" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="123" StartY="44" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="106" StartY="44" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="110" StartY="28" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="141" StartY="30" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="144" StartY="24" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="151" StartY="29" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="140" StartY="28" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="150" StartY="21" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="160" StartY="47" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="157" StartY="46" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="158" StartY="51" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="151" StartY="51" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="132" StartY="101" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="137" StartY="32" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="136" StartY="31" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="137" StartY="32" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="136" StartY="31" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="137" StartY="32" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="168" StartY="56" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="157" StartY="57" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="158" StartY="57" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="156" StartY="57" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="125" StartY="103" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="125" StartY="101" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="128" StartY="107" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="162" StartY="127" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="166" StartY="131" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="159" StartY="134" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="163" StartY="136" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="148" StartY="130" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="205" StartY="111" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="199" StartY="108" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="221" StartY="113" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="223" StartY="121" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="217" StartY="119" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="203" StartY="105" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="214" StartY="106" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="211" StartY="109" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="211" StartY="109" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="203" StartY="66" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="208" StartY="69" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="202" StartY="70" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="200" StartY="68" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="227" StartY="92" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="235" StartY="90" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="233" StartY="95" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="201" StartY="36" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="216" StartY="98" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="227" StartY="75" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="216" StartY="98" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="207" StartY="40" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="205" StartY="40" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="198" StartY="38" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="111" StartY="144" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="105" StartY="148" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="111" StartY="148" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="90" StartY="160" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="96" StartY="156" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="79" StartY="171" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="66" StartY="182" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="71" StartY="187" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="64" StartY="191" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="65" StartY="187" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="29" StartY="171" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="38" StartY="174" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="30" StartY="180" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="26" StartY="177" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="30" StartY="177" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="56" StartY="198" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="205" StartY="43" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="104" StartY="134" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="104" StartY="134" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="104" StartY="134" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="82" StartY="152" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="83" StartY="151" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="87" StartY="180" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="68" StartY="199" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="69" StartY="199" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="68" StartY="199" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="68" StartY="199" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="29" StartY="155" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="47" StartY="165" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="42" StartY="193" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="42" StartY="193" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="45" StartY="162" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="49" StartY="198" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="52" StartY="203" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="51" StartY="200" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="37" StartY="212" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="40" StartY="215" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="40" StartY="208" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="45" StartY="210" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="40" StartY="209" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="69" StartY="225" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="70" StartY="218" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="188" StartY="130" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="194" StartY="133" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="190" StartY="133" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="193" StartY="138" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="187" StartY="138" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="196" StartY="142" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="183" StartY="134" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="103" StartY="67" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="97" StartY="64" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="89" StartY="42" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="93" StartY="42" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="82" StartY="48" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="101" StartY="50" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="88" StartY="48" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="226" StartY="65" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="201" StartY="186" Dir="-1" Element="6" />
@@ -11742,56 +11742,56 @@
 			<Spawn Index="912" Distance="30" StartX="198" StartY="192" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="224" StartY="178" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="229" StartY="179" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="230" StartY="184" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="224" StartY="185" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="224" StartY="181" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="229" StartY="176" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="216" StartY="178" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="224" StartY="176" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="188" StartY="203" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="193" StartY="209" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="190" StartY="206" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="194" StartY="202" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="175" StartY="212" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="175" StartY="205" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="179" StartY="215" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="175" StartY="200" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="179" StartY="209" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="145" StartY="175" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="149" StartY="181" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="144" StartY="196" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="147" StartY="202" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="140" StartY="202" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="140" StartY="209" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="140" StartY="185" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="142" StartY="187" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="140" StartY="194" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="139" StartY="195" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="136" StartY="198" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="136" StartY="198" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="76" StartY="78" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="80" StartY="82" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="70" StartY="81" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="73" StartY="78" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="75" StartY="81" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="75" StartY="74" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="32" StartY="50" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="38" StartY="55" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="29" StartY="54" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="36" StartY="51" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="26" StartY="43" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="48" StartY="36" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="52" StartY="40" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="48" StartY="36" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="49" StartY="37" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="42" StartY="32" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="25" StartY="99" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="30" StartY="103" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="25" StartY="104" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="26" StartY="108" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="18" StartY="108" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="55" StartY="98" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="60" StartY="98" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="59" StartY="101" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="60" StartY="89" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="63" StartY="95" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="66" StartY="97" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="90" StartY="118" Dir="-1" Element="6" />
 			<Spawn Index="912" Distance="30" StartX="95" StartY="120" Dir="-1" Element="6" />
-			<Spawn Index="912" Distance="30" StartX="102" StartY="121" Dir="-1" Element="6" />
+			<Spawn Index="912" Distance="30" StartX="100" StartY="124" Dir="-1" Element="6" />
 			<!--(913) Magma Shaman [Lv.750]-->
-			<Spawn Index="913" Distance="30" StartX="226" StartY="116" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="228" StartY="98" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="217" StartY="91" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="218" StartY="80" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="215" StartY="105" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="216" StartY="98" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="213" StartY="94" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="219" StartY="75" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="221" StartY="70" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="235" StartY="41" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="229" StartY="35" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="233" StartY="34" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="231" StartY="43" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="217" StartY="41" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="217" StartY="38" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="217" StartY="38" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="217" StartY="41" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="213" StartY="48" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="219" StartY="51" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="198" StartY="45" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="213" StartY="44" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="202" StartY="49" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="83" StartY="147" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="86" StartY="150" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="83" StartY="152" Dir="-1" Element="6" />
@@ -11799,28 +11799,28 @@
 			<Spawn Index="913" Distance="30" StartX="96" StartY="176" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="102" StartY="177" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="98" StartY="180" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="34" StartY="172" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="45" StartY="162" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="68" StartY="211" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="71" StartY="199" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="77" StartY="195" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="71" StartY="200" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="91" StartY="198" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="102" StartY="204" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="97" StartY="207" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="105" StartY="210" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="97" StartY="204" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="99" StartY="214" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="96" StartY="211" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="64" StartY="226" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="73" StartY="226" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="64" StartY="232" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="194" StartY="178" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="227" StartY="182" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="203" StartY="222" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="208" StartY="222" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="209" StartY="230" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="203" StartY="227" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="209" StartY="227" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="136" StartY="158" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="140" StartY="161" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="197" StartY="176" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="227" StartY="176" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="189" StartY="226" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="221" StartY="211" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="224" StartY="215" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="189" StartY="227" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="223" StartY="214" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="132" StartY="158" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="132" StartY="161" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="122" StartY="187" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="126" StartY="186" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="125" StartY="191" Dir="-1" Element="6" />
@@ -11829,25 +11829,58 @@
 			<Spawn Index="913" Distance="30" StartX="71" StartY="61" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="64" StartY="59" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="68" StartY="62" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="42" StartY="69" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="55" StartY="70" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="53" StartY="65" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="51" StartY="75" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="46" StartY="72" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="27" StartY="79" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="21" StartY="77" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="23" StartY="81" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="30" StartY="129" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="55" StartY="72" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="40" StartY="90" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="21" StartY="96" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="21" StartY="96" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="33" StartY="132" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="34" StartY="127" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="34" StartY="134" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="40" StartY="121" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="47" StartY="106" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="47" StartY="112" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="40" StartY="108" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="74" StartY="104" Dir="-1" Element="6" />
-			<Spawn Index="913" Distance="30" StartX="77" StartY="111" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="69" StartY="104" Dir="-1" Element="6" />
+			<Spawn Index="913" Distance="30" StartX="81" StartY="111" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="65" StartY="120" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="72" StartY="122" Dir="-1" Element="6" />
 			<Spawn Index="913" Distance="30" StartX="62" StartY="124" Dir="-1" Element="6" />
+			<!--(914) (Elite) Magma Gladiator [Lv.760] (S22 fix 2026-12-09)-->
+			<Spawn Index="914" Distance="2" StartX="34" StartY="134" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="226" StartY="65" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="188" StartY="203" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="105" StartY="28" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="69" StartY="225" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="170" StartY="90" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="76" StartY="78" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="96" StartY="176" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="119" StartY="84" Dir="-1" Element="6" />
+			<Spawn Index="914" Distance="2" StartX="83" StartY="119" Dir="-1" Element="6" />
+			<!--(915) (Elite) Magma Hook [Lv.760] (S22 fix 2026-12-09)-->
+			<Spawn Index="915" Distance="2" StartX="78" StartY="144" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="221" StartY="70" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="128" StartY="38" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="64" StartY="59" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="97" StartY="204" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="26" StartY="108" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="101" StartY="62" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="65" StartY="120" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="134" StartY="34" Dir="-1" Element="6" />
+			<Spawn Index="915" Distance="2" StartX="97" StartY="64" Dir="-1" Element="6" />
+			<!--(916) (Elite) Magma Shaman [Lv.760] (S22 fix 2026-12-09)-->
+			<Spawn Index="916" Distance="2" StartX="119" StartY="84" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="69" StartY="225" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="188" StartY="203" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="226" StartY="65" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="34" StartY="134" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="64" StartY="59" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="96" StartY="176" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="134" StartY="34" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="170" StartY="90" Dir="-1" Element="6" />
+			<Spawn Index="916" Distance="2" StartX="83" StartY="119" Dir="-1" Element="6" />
 		</Spot>
 	</Map>
 	<Map Number="139" Name="Boss Battle">
@@ -13053,6 +13086,389 @@
 			<Spawn Index="960" Distance="3" StartX="86" StartY="236" Dir="8" Element="5" />
 		</Spot>
 	</Map>
+	<Map Number="143" Name="Kardamahal Underground Temple">
+		<Spot Type="4" Description="Fire (Season 21 data)">
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="15" StartY="9" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="13" StartY="7" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="10" StartY="7" Dir="-1" Element="1" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="11" StartY="37" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="9" StartY="36" Dir="-1" Element="1" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="49" StartY="56" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="51" StartY="54" Dir="-1" Element="1" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="50" StartY="14" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="50" StartY="15" Dir="-1" Element="1" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="73" StartY="9" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="72" StartY="9" Dir="-1" Element="1" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="92" StartY="21" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="91" StartY="15" Dir="-1" Element="1" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="83" StartY="63" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="81" StartY="65" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="15" StartY="12" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="13" StartY="12" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="10" StartY="7" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="12" StartY="38" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="11" StartY="34" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="47" StartY="54" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="51" StartY="58" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="50" StartY="15" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="44" StartY="10" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="72" StartY="14" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="73" StartY="13" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="86" StartY="20" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="92" StartY="20" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="83" StartY="62" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="79" StartY="62" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="11" StartY="11" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="8" StartY="12" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="12" StartY="38" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="9" StartY="37" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="47" StartY="58" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="49" StartY="57" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="43" StartY="11" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="44" StartY="15" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="69" StartY="10" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="66" StartY="10" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="88" StartY="21" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="91" StartY="15" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="84" StartY="60" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="82" StartY="66" Dir="-1" Element="1" />
+		</Spot>
+		<Spot Type="4" Description="Water (Season 21 data)">
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="229" StartY="11" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="234" StartY="13" Dir="-1" Element="2" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="240" StartY="32" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="242" StartY="31" Dir="-1" Element="2" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="241" StartY="53" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="243" StartY="55" Dir="-1" Element="2" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="201" StartY="11" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="199" StartY="14" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="200" StartY="14" Dir="-1" Element="2" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="161" StartY="12" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="164" StartY="13" Dir="-1" Element="2" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="150" StartY="58" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="151" StartY="60" Dir="-1" Element="2" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="228" StartY="16" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="229" StartY="10" Dir="-1" Element="2" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="243" StartY="33" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="238" StartY="29" Dir="-1" Element="2" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="239" StartY="57" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="244" StartY="54" Dir="-1" Element="2" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="201" StartY="17" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="195" StartY="10" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="196" StartY="11" Dir="-1" Element="2" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="159" StartY="11" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="163" StartY="10" Dir="-1" Element="2" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="153" StartY="60" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="149" StartY="57" Dir="-1" Element="2" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="226" StartY="18" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="232" StartY="12" Dir="-1" Element="2" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="239" StartY="32" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="245" StartY="33" Dir="-1" Element="2" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="240" StartY="57" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="244" StartY="55" Dir="-1" Element="2" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="202" StartY="14" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="200" StartY="17" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="195" StartY="13" Dir="-1" Element="2" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="160" StartY="12" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="164" StartY="8" Dir="-1" Element="2" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="151" StartY="59" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="153" StartY="59" Dir="-1" Element="2" />
+		</Spot>
+		<Spot Type="4" Description="Eath (Season 21 data)">
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="66" StartY="88" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="63" StartY="85" Dir="-1" Element="3" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="81" StartY="95" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="87" StartY="99" Dir="-1" Element="3" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="109" StartY="80" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="102" StartY="85" Dir="-1" Element="3" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="85" StartY="203" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="93" StartY="207" Dir="-1" Element="3" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="53" StartY="220" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="50" StartY="219" Dir="-1" Element="3" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="37" StartY="196" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="32" StartY="197" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="35" StartY="193" Dir="-1" Element="3" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="63" StartY="86" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="62" StartY="89" Dir="-1" Element="3" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="88" StartY="92" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="82" StartY="97" Dir="-1" Element="3" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="109" StartY="79" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="102" StartY="83" Dir="-1" Element="3" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="92" StartY="201" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="88" StartY="206" Dir="-1" Element="3" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="52" StartY="220" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="52" StartY="216" Dir="-1" Element="3" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="35" StartY="196" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="34" StartY="198" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="34" StartY="194" Dir="-1" Element="3" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="65" StartY="84" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="67" StartY="86" Dir="-1" Element="3" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="81" StartY="98" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="81" StartY="95" Dir="-1" Element="3" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="105" StartY="81" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="111" StartY="80" Dir="-1" Element="3" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="86" StartY="202" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="89" StartY="205" Dir="-1" Element="3" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="52" StartY="219" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="50" StartY="220" Dir="-1" Element="3" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="35" StartY="197" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="31" StartY="201" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="31" StartY="197" Dir="-1" Element="3" />
+		</Spot>
+		<Spot Type="4" Description="Wind (Season 21 data)">
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="161" StartY="88" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="157" StartY="88" Dir="-1" Element="4" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="170" StartY="134" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="165" StartY="127" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="164" StartY="132" Dir="-1" Element="4" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="192" StartY="131" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="187" StartY="130" Dir="-1" Element="4" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="219" StartY="135" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="221" StartY="140" Dir="-1" Element="4" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="239" StartY="111" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="241" StartY="112" Dir="-1" Element="4" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="241" StartY="87" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="239" StartY="87" Dir="-1" Element="4" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="158" StartY="89" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="155" StartY="90" Dir="-1" Element="4" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="162" StartY="134" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="167" StartY="128" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="161" StartY="128" Dir="-1" Element="4" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="187" StartY="128" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="189" StartY="131" Dir="-1" Element="4" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="221" StartY="136" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="215" StartY="137" Dir="-1" Element="4" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="244" StartY="106" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="242" StartY="112" Dir="-1" Element="4" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="242" StartY="90" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="240" StartY="87" Dir="-1" Element="4" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="155" StartY="88" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="151" StartY="88" Dir="-1" Element="4" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="164" StartY="126" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="167" StartY="135" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="165" StartY="129" Dir="-1" Element="4" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="192" StartY="127" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="189" StartY="126" Dir="-1" Element="4" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="220" StartY="137" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="215" StartY="136" Dir="-1" Element="4" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="242" StartY="109" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="240" StartY="106" Dir="-1" Element="4" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="243" StartY="88" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="242" StartY="84" Dir="-1" Element="4" />
+		</Spot>
+		<Spot Type="4" Description="Darkness (Season 21 data)">
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="234" StartY="177" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="233" StartY="183" Dir="-1" Element="5" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="208" StartY="213" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="211" StartY="213" Dir="-1" Element="5" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="205" StartY="157" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="209" StartY="157" Dir="-1" Element="5" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="170" StartY="205" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="168" StartY="208" Dir="-1" Element="5" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="171" StartY="226" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="177" StartY="227" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="180" StartY="234" Dir="-1" Element="5" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="124" StartY="203" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="122" StartY="201" Dir="-1" Element="5" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="228" StartY="180" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="228" StartY="183" Dir="-1" Element="5" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="212" StartY="204" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="213" StartY="206" Dir="-1" Element="5" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="209" StartY="164" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="205" StartY="164" Dir="-1" Element="5" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="167" StartY="207" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="172" StartY="205" Dir="-1" Element="5" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="173" StartY="229" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="176" StartY="227" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="176" StartY="230" Dir="-1" Element="5" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="126" StartY="204" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="127" StartY="203" Dir="-1" Element="5" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="230" StartY="181" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="231" StartY="177" Dir="-1" Element="5" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="209" StartY="207" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="213" StartY="211" Dir="-1" Element="5" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="205" StartY="163" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="211" StartY="164" Dir="-1" Element="5" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="167" StartY="209" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="172" StartY="209" Dir="-1" Element="5" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="174" StartY="234" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="178" StartY="233" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="176" StartY="232" Dir="-1" Element="5" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="126" StartY="206" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="120" StartY="201" Dir="-1" Element="5" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="23" StartY="69" Dir="-1" Element="1" />
+			<Spawn Index="963" Distance="5" StartX="15" StartY="68" Dir="-1" Element="1" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="197" StartY="64" Dir="-1" Element="2" />
+			<Spawn Index="963" Distance="5" StartX="199" StartY="65" Dir="-1" Element="2" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="71" StartY="151" Dir="-1" Element="3" />
+			<Spawn Index="963" Distance="5" StartX="66" StartY="149" Dir="-1" Element="3" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="226" StartY="150" Dir="-1" Element="4" />
+			<Spawn Index="963" Distance="5" StartX="226" StartY="151" Dir="-1" Element="4" />
+			<!--(963) Devil Sword-->
+			<Spawn Index="963" Distance="5" StartX="230" StartY="216" Dir="-1" Element="5" />
+			<Spawn Index="963" Distance="5" StartX="226" StartY="213" Dir="-1" Element="5" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="23" StartY="62" Dir="-1" Element="1" />
+			<Spawn Index="964" Distance="5" StartX="16" StartY="64" Dir="-1" Element="1" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="201" StartY="67" Dir="-1" Element="2" />
+			<Spawn Index="964" Distance="5" StartX="199" StartY="67" Dir="-1" Element="2" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="64" StartY="143" Dir="-1" Element="3" />
+			<Spawn Index="964" Distance="5" StartX="66" StartY="143" Dir="-1" Element="3" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="229" StartY="148" Dir="-1" Element="4" />
+			<Spawn Index="964" Distance="5" StartX="230" StartY="152" Dir="-1" Element="4" />
+			<!--(964) Devil Scythe-->
+			<Spawn Index="964" Distance="5" StartX="231" StartY="210" Dir="-1" Element="5" />
+			<Spawn Index="964" Distance="5" StartX="226" StartY="210" Dir="-1" Element="5" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="18" StartY="67" Dir="-1" Element="1" />
+			<Spawn Index="965" Distance="5" StartX="18" StartY="64" Dir="-1" Element="1" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="199" StartY="69" Dir="-1" Element="2" />
+			<Spawn Index="965" Distance="5" StartX="199" StartY="68" Dir="-1" Element="2" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="71" StartY="145" Dir="-1" Element="3" />
+			<Spawn Index="965" Distance="5" StartX="66" StartY="144" Dir="-1" Element="3" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="228" StartY="150" Dir="-1" Element="4" />
+			<Spawn Index="965" Distance="5" StartX="232" StartY="153" Dir="-1" Element="4" />
+			<!--(965) Devil Sorcerer-->
+			<Spawn Index="965" Distance="5" StartX="227" StartY="213" Dir="-1" Element="5" />
+			<Spawn Index="965" Distance="5" StartX="229" StartY="217" Dir="-1" Element="5" />
+			<!--(966) (Elite) Devil Sword [Lv.960] (S22 fix 2026-12-09)-->
+			<Spawn Index="966" Distance="2" StartX="15" StartY="68" Dir="-1" Element="1" />
+			<Spawn Index="966" Distance="2" StartX="92" StartY="20" Dir="-1" Element="1" />
+			<Spawn Index="966" Distance="2" StartX="242" StartY="31" Dir="-1" Element="2" />
+			<Spawn Index="966" Distance="2" StartX="150" StartY="58" Dir="-1" Element="2" />
+			<Spawn Index="966" Distance="2" StartX="35" StartY="196" Dir="-1" Element="3" />
+			<Spawn Index="966" Distance="2" StartX="109" StartY="79" Dir="-1" Element="3" />
+			<Spawn Index="966" Distance="2" StartX="243" StartY="88" Dir="-1" Element="4" />
+			<Spawn Index="966" Distance="2" StartX="162" StartY="134" Dir="-1" Element="4" />
+			<Spawn Index="966" Distance="2" StartX="178" StartY="233" Dir="-1" Element="5" />
+			<Spawn Index="966" Distance="2" StartX="209" StartY="157" Dir="-1" Element="5" />
+			<!--(967) (Elite) Devil Scythe [Lv.960] (S22 fix 2026-12-09)-->
+			<Spawn Index="967" Distance="2" StartX="18" StartY="64" Dir="-1" Element="1" />
+			<Spawn Index="967" Distance="2" StartX="72" StartY="9" Dir="-1" Element="1" />
+			<Spawn Index="967" Distance="2" StartX="196" StartY="11" Dir="-1" Element="2" />
+			<Spawn Index="967" Distance="2" StartX="151" StartY="60" Dir="-1" Element="2" />
+			<Spawn Index="967" Distance="2" StartX="109" StartY="80" Dir="-1" Element="3" />
+			<Spawn Index="967" Distance="2" StartX="50" StartY="220" Dir="-1" Element="3" />
+			<Spawn Index="967" Distance="2" StartX="219" StartY="135" Dir="-1" Element="4" />
+			<Spawn Index="967" Distance="2" StartX="155" StartY="88" Dir="-1" Element="4" />
+			<Spawn Index="967" Distance="2" StartX="120" StartY="201" Dir="-1" Element="5" />
+			<Spawn Index="967" Distance="2" StartX="234" StartY="177" Dir="-1" Element="5" />
+			<!--(968) (Elite) Devil Sorcerer [Lv.960] (S22 fix 2026-12-09)-->
+			<Spawn Index="968" Distance="2" StartX="43" StartY="11" Dir="-1" Element="1" />
+			<Spawn Index="968" Distance="2" StartX="81" StartY="65" Dir="-1" Element="1" />
+			<Spawn Index="968" Distance="2" StartX="200" StartY="17" Dir="-1" Element="2" />
+			<Spawn Index="968" Distance="2" StartX="151" StartY="59" Dir="-1" Element="2" />
+			<Spawn Index="968" Distance="2" StartX="35" StartY="197" Dir="-1" Element="3" />
+			<Spawn Index="968" Distance="2" StartX="105" StartY="81" Dir="-1" Element="3" />
+			<Spawn Index="968" Distance="2" StartX="241" StartY="87" Dir="-1" Element="4" />
+			<Spawn Index="968" Distance="2" StartX="161" StartY="128" Dir="-1" Element="4" />
+			<Spawn Index="968" Distance="2" StartX="230" StartY="181" Dir="-1" Element="5" />
+			<Spawn Index="968" Distance="2" StartX="122" StartY="201" Dir="-1" Element="5" />
+		</Spot>
+	</Map>
 		<Map Number="144" Name="Swamp of Destruction">
 		<Spot Type="4" Description="Single Point Elemental Monsters">
 			<!--(969) Shadow Master of Destruction [Lv.1000]-->
@@ -13357,6 +13773,33 @@
 			<Spawn Index="971" Distance="3" StartX="117" StartY="48" Dir="-1" Element="1" />
 			<Spawn Index="971" Distance="3" StartX="114" StartY="38" Dir="-1" Element="1" />
 			<Spawn Index="971" Distance="3" StartX="109" StartY="40" Dir="-1" Element="1" />
+			<!--(972) (Elite) Shadow Master of Destruction [Lv.1010] (S22 fix 2026-12-09)-->
+			<Spawn Index="972" Distance="2" StartX="71" StartY="11" Dir="-1" Element="1" />
+			<Spawn Index="972" Distance="2" StartX="36" StartY="142" Dir="-1" Element="1" />
+			<Spawn Index="972" Distance="2" StartX="223" StartY="103" Dir="-1" Element="2" />
+			<Spawn Index="972" Distance="2" StartX="184" StartY="212" Dir="-1" Element="2" />
+			<Spawn Index="972" Distance="2" StartX="63" StartY="163" Dir="-1" Element="3" />
+			<Spawn Index="972" Distance="2" StartX="182" StartY="218" Dir="-1" Element="3" />
+			<Spawn Index="972" Distance="2" StartX="222" StartY="78" Dir="-1" Element="4" />
+			<Spawn Index="972" Distance="2" StartX="101" StartY="74" Dir="-1" Element="4" />
+			<!--(973) (Elite) Napin of Destruction [Lv.1010] (S22 fix 2026-12-09)-->
+			<Spawn Index="973" Distance="2" StartX="46" StartY="110" Dir="-1" Element="1" />
+			<Spawn Index="973" Distance="2" StartX="75" StartY="9" Dir="-1" Element="1" />
+			<Spawn Index="973" Distance="2" StartX="239" StartY="85" Dir="-1" Element="2" />
+			<Spawn Index="973" Distance="2" StartX="165" StartY="199" Dir="-1" Element="2" />
+			<Spawn Index="973" Distance="2" StartX="104" StartY="192" Dir="-1" Element="3" />
+			<Spawn Index="973" Distance="2" StartX="18" StartY="136" Dir="-1" Element="3" />
+			<Spawn Index="973" Distance="2" StartX="200" StartY="73" Dir="-1" Element="4" />
+			<Spawn Index="973" Distance="2" StartX="102" StartY="71" Dir="-1" Element="4" />
+			<!--(974) (Elite) Sapi Queen of Destruction [Lv.1010] (S22 fix 2026-12-09)-->
+			<Spawn Index="974" Distance="2" StartX="71" StartY="110" Dir="-1" Element="1" />
+			<Spawn Index="974" Distance="2" StartX="54" StartY="11" Dir="-1" Element="1" />
+			<Spawn Index="974" Distance="2" StartX="162" StartY="193" Dir="-1" Element="2" />
+			<Spawn Index="974" Distance="2" StartX="240" StartY="77" Dir="-1" Element="2" />
+			<Spawn Index="974" Distance="2" StartX="35" StartY="208" Dir="-1" Element="3" />
+			<Spawn Index="974" Distance="2" StartX="164" StartY="224" Dir="-1" Element="3" />
+			<Spawn Index="974" Distance="2" StartX="170" StartY="16" Dir="-1" Element="4" />
+			<Spawn Index="974" Distance="2" StartX="106" StartY="79" Dir="-1" Element="4" />
 		</Spot>
 	</Map>
 	<Map Number="145" Name="Aquilas Temple">
@@ -13539,6 +13982,39 @@
 			<Spawn Index="977" Distance="2" StartX="231" StartY="159" Dir="6" Element="4" />
 			<Spawn Index="977" Distance="2" StartX="217" StartY="164" Dir="6" Element="4" />
 			<Spawn Index="977" Distance="2" StartX="161" StartY="141" Dir="6" Element="4" />
+			<!--(978) (Elite) Aquila Warrior [Lv.1160] (S22 fix 2026-12-09)-->
+			<Spawn Index="978" Distance="2" StartX="114" StartY="43" Dir="-1" Element="1" />
+			<Spawn Index="978" Distance="2" StartX="181" StartY="74" Dir="-1" Element="1" />
+			<Spawn Index="978" Distance="2" StartX="14" StartY="147" Dir="-1" Element="2" />
+			<Spawn Index="978" Distance="2" StartX="88" StartY="124" Dir="-1" Element="2" />
+			<Spawn Index="978" Distance="2" StartX="144" StartY="234" Dir="-1" Element="3" />
+			<Spawn Index="978" Distance="2" StartX="86" StartY="145" Dir="-1" Element="3" />
+			<Spawn Index="978" Distance="2" StartX="161" StartY="141" Dir="-1" Element="4" />
+			<Spawn Index="978" Distance="2" StartX="234" StartY="160" Dir="-1" Element="4" />
+			<Spawn Index="978" Distance="2" StartX="149" StartY="14" Dir="-1" Element="5" />
+			<Spawn Index="978" Distance="2" StartX="181" StartY="95" Dir="-1" Element="5" />
+			<!--(979) (Elite) Aquila Gunner [Lv.1160] (S22 fix 2026-12-09)-->
+			<Spawn Index="979" Distance="2" StartX="64" StartY="12" Dir="-1" Element="1" />
+			<Spawn Index="979" Distance="2" StartX="87" StartY="94" Dir="-1" Element="1" />
+			<Spawn Index="979" Distance="2" StartX="15" StartY="144" Dir="-1" Element="2" />
+			<Spawn Index="979" Distance="2" StartX="88" StartY="127" Dir="-1" Element="2" />
+			<Spawn Index="979" Distance="2" StartX="134" StartY="194" Dir="-1" Element="3" />
+			<Spawn Index="979" Distance="2" StartX="80" StartY="216" Dir="-1" Element="3" />
+			<Spawn Index="979" Distance="2" StartX="230" StartY="126" Dir="-1" Element="4" />
+			<Spawn Index="979" Distance="2" StartX="166" StartY="212" Dir="-1" Element="4" />
+			<Spawn Index="979" Distance="2" StartX="196" StartY="37" Dir="-1" Element="5" />
+			<Spawn Index="979" Distance="2" StartX="162" StartY="90" Dir="-1" Element="5" />
+			<!--(980) (Elite) Aquila Magician [Lv.1160] (S22 fix 2026-12-09)-->
+			<Spawn Index="980" Distance="2" StartX="69" StartY="69" Dir="-1" Element="1" />
+			<Spawn Index="980" Distance="2" StartX="87" StartY="11" Dir="-1" Element="1" />
+			<Spawn Index="980" Distance="2" StartX="13" StartY="171" Dir="-1" Element="2" />
+			<Spawn Index="980" Distance="2" StartX="84" StartY="126" Dir="-1" Element="2" />
+			<Spawn Index="980" Distance="2" StartX="164" StartY="192" Dir="-1" Element="3" />
+			<Spawn Index="980" Distance="2" StartX="83" StartY="220" Dir="-1" Element="3" />
+			<Spawn Index="980" Distance="2" StartX="229" StartY="130" Dir="-1" Element="4" />
+			<Spawn Index="980" Distance="2" StartX="165" StartY="169" Dir="-1" Element="4" />
+			<Spawn Index="980" Distance="2" StartX="148" StartY="18" Dir="-1" Element="5" />
+			<Spawn Index="980" Distance="2" StartX="182" StartY="89" Dir="-1" Element="5" />
 		</Spot>
 	</Map>
 	<Map Number="146" Name="Raklion of Oblivion">

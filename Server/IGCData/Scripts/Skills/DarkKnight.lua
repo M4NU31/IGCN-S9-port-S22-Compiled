@@ -158,7 +158,7 @@ function SwellLife(oPlayer, oTarget, PartyBonus)
 	local Vitality = Stats.Get(oPlayer, STAT_VITALITY, STAT_BOTHTYPE)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local SkillEffect = Vitality / 100 + 12 + Energy / 20 + PartyBonus
-	local SkillTime = Energy / 10 + 60
+	local SkillTime = 3600	-- S22 class renewal: fixed 1 hour (was Energy / 10 + 60)
 
 	return SkillEffect, SkillTime
 end
@@ -391,7 +391,7 @@ function SwellLifeStrengthener_DarkKnight(oPlayer, oTarget, PartyBonus)
 	local Vitality = Stats.Get(oPlayer, STAT_VITALITY, STAT_BOTHTYPE)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local SkillEffect = Vitality / 100 + 12 + Energy / 20 + PartyBonus
-	local SkillTime = Energy / 10 + 60
+	local SkillTime = 3600	-- S22 class renewal: fixed 1 hour (was Energy / 10 + 60)
 
 	return SkillEffect, SkillTime
 end
@@ -401,7 +401,7 @@ function SwellLifeProficiency_DarkKnight(oPlayer, oTarget, PartyBonus)
 	local Vitality = Stats.Get(oPlayer, STAT_VITALITY, STAT_BOTHTYPE)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local SkillEffect = Vitality / 100 + 12 + Energy / 20 + PartyBonus
-	local SkillTime = Energy / 10 + 60
+	local SkillTime = 3600	-- S22 class renewal: fixed 1 hour (was Energy / 10 + 60)
 
 	return SkillEffect, SkillTime
 end
@@ -411,7 +411,7 @@ function SwellLifeMastery(oPlayer, oTarget, PartyBonus)
 	local Vitality = Stats.Get(oPlayer, STAT_VITALITY, STAT_BOTHTYPE)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local SkillEffect = Vitality / 100 + 12 + Energy / 20 + PartyBonus
-	local SkillTime = Energy / 10 + 60
+	local SkillTime = 3600	-- S22 class renewal: fixed 1 hour (was Energy / 10 + 60)
 
 	return SkillEffect, SkillTime
 end

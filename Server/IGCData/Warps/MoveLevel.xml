@@ -97,4 +97,7 @@
 	<Move Level="1600" MapNumber="145" StartX="1" StartY="1" EndX="255" EndY="255" Name="Aquila's Temple" />
 	<Move Level="1650" MapNumber="146" StartX="1" StartY="1" EndX="255" EndY="255" Name="Forgotten Raklion" />
 	<Move Level="1000" MapNumber="199" StartX="1" StartY="1" EndX="255" EndY="255" Name="Lost Land of Tarkan" />
+	<Move Level="0" MapNumber="95" StartX="1" StartY="1" EndX="255" EndY="255" Name="Debenter" />
+	<Move Level="0" MapNumber="100" StartX="1" StartY="1" EndX="255" EndY="255" Name="Urk Mountain" />
+	<Move Level="0" MapNumber="110" StartX="1" StartY="1" EndX="255" EndY="255" Name="Nars" />
 </MoveSettings>

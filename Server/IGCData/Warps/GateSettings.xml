@@ -650,7 +650,7 @@
 	<Gate Index="725" Flag="1" MapNumber="145" StartX="132" StartY="140" EndX="134" EndY="143" Target="726" Direction="0" MinLevel="1600" GoToGate="-1" Name="Move: Aquilas Temple to Aquilas Temple" />
 	<Gate Index="726" Flag="2" MapNumber="145" StartX="132" StartY="82" EndX="135" EndY="84" Target="0" Direction="0" MinLevel="1600" GoToGate="-1" Name="Target for Gate 725" />
 	<Gate Index="727" Flag="0" MapNumber="34" StartX="126" StartY="28" EndX="132" EndY="33" Target="0" Direction="0" MinLevel="1000" GoToGate="-1" Name="Warp: Crywolf" />
-	<Gate Index="728" Flag="0" MapNumber="146" StartX="135" StartY="20" EndX="135" EndY="25" Target="0" Direction="0" MinLevel="1650" GoToGate="-1" Name="Warp: Raklion of Oblivion" />
+	<Gate Index="728" Flag="0" MapNumber="146" StartX="135" StartY="20" EndX="135" EndY="25" Target="0" Direction="0" MinLevel="1650" GoToGate="728" Name="Warp: Raklion of Oblivion" />
 	<Gate Index="729" Flag="1" MapNumber="57" StartX="230" StartY="150" EndX="236" EndY="152" Target="730" Direction="0" MinLevel="1650" GoToGate="-1" Name="Move: Raklion to Raklion of Oblivion" />
 	<Gate Index="730" Flag="2" MapNumber="146" StartX="135" StartY="20" EndX="135" EndY="25" Target="0" Direction="0" MinLevel="1650" GoToGate="-1" Name="Target for Gate 729" />
 	<Gate Index="731" Flag="1" MapNumber="146" StartX="130" StartY="19" EndX="131" EndY="22" Target="732" Direction="0" MinLevel="1650" GoToGate="-1" Name="Move: Raklion of Oblivion to Raklion" />

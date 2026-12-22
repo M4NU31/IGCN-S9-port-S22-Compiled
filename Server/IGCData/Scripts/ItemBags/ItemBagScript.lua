@@ -378,6 +378,38 @@ function LoadItemBag() -- Bags Load
 	ItemBag.Add(BAG_MONSTER, 0,966,'Monster_(966)_Elite_Devil_Sword') -- DropFunction /2/
 	ItemBag.Add(BAG_MONSTER, 0,967,'Monster_(967)_Elite_Devil_Scythe') -- DropFunction /2/
 	ItemBag.Add(BAG_MONSTER, 0,968,'Monster_(968)_Elite_Devil_Sorcerer') -- DropFunction /2/
+-- S22 fix 2026-12-09: elite bags 986-988 (added 13:22, were not registered) and the missing S19-S21 elites
+ItemBag.Add(BAG_MONSTER, 0,986,'Monster_(986)_Elite_Giant_Mammoth_of_Oblivion') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,987,'Monster_(987)_Elite_Giant_of_Oblivion') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,988,'Monster_(988)_Elite_Iron_Knight_of_Oblivion') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,864,'Monster_(864)_Elite_Great_Drakan') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,865,'Monster_(865)_Elite_Phoenix_of_Darkness') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,870,'Monster_(870)_Elite_Temple_Ogre') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,871,'Monster_(871)_Elite_Temple_Gremlin') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,872,'Monster_(872)_Elite_Temple_Gargoyle') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,879,'Monster_(879)_Elite_Ashy_Golem') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,880,'Monster_(880)_Elite_Ashy_Bloody_Witch_Queen') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,898,'Monster_(898)_Elite_Crimson_Lycan') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,899,'Monster_(899)_Elite_Crimson_Minos') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,900,'Monster_(900)_Elite_Crimson_Harpy') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,908,'Monster_(908)_Elite_Underground_Persona') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,909,'Monster_(909)_Elite_Underground_Twin_Tale') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,910,'Monster_(910)_Elite_Underground_Dreadfear') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,914,'Monster_(914)_Elite_Magma_Gladiator') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,915,'Monster_(915)_Elite_Magma_Hook') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,916,'Monster_(916)_Elite_Magma_Shaman') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,945,'Monster_(945)_Elite_Storm_Guard') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,946,'Monster_(946)_Elite_Storm_Reaper') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,947,'Monster_(947)_Elite_Storm_Fiend') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,958,'Monster_(958)_Elite_Twisted_Crypta') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,959,'Monster_(959)_Elite_Twisted_Gollock') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,960,'Monster_(960)_Elite_Twisted_Condra') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,972,'Monster_(972)_Elite_Shadow_Master_of_Destruction') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,973,'Monster_(973)_Elite_Napin_of_Destruction') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,974,'Monster_(974)_Elite_Sapi_Queen_of_Destruction') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,978,'Monster_(978)_Elite_Aquila_Warrior') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,979,'Monster_(979)_Elite_Aquila_Gunner') -- DropFunction /2/
+ItemBag.Add(BAG_MONSTER, 0,980,'Monster_(980)_Elite_Aquila_Magician') -- DropFunction /2/
 
 -- ====================================================================
 -- EventBags -- BagType, EventID, 0, 'FileName'

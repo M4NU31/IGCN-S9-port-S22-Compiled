@@ -58,8 +58,7 @@
 			<Item Cat="13" Index="1" Level="0" Durability="0" Probability="200000" /> <!-- Satan -->
 			<Item Cat="13" Index="2" Level="0" Durability="0" Probability="200000" /> <!-- Horn of Uniria -->
 			<Item Cat="14" Index="37" Level="0" Durability="0" Probability="200000" /> <!-- Large SD Potion -->
-			<Item Cat="14" Index="40" Level="0" Durability="0" Probability="150000" /> <!-- Large Complex Potion -->
-			<Item Cat="12" Index="141" Level="0" Durability="0" Probability="50000" /> <!--  -->
+			<Item Cat="14" Index="40" Level="0" Durability="0" Probability="200000" /> <!-- Large Complex Potion [TROPHYFIX] was 150000, +50000 from the removed non-existent item 12,141 -->
 		</Combination>
 
 		<Combination Level="2">
@@ -75,7 +74,7 @@
 			<Item Cat="14" Index="13" Level="0" Durability="0" Probability="200000" /> <!-- Jewel of Bless -->
 			<Item Cat="14" Index="14" Level="0" Durability="0" Probability="250000" /> <!-- Jewel of Soul -->
 			<Item Cat="14" Index="16" Level="0" Durability="0" Probability="200000" /> <!-- Jewel of Life -->
-			<Item Cat="14" Index="14" Level="0" Durability="10" Probability="250000" /> <!-- Jewel of Guardian x10 -->
+			<Item Cat="14" Index="31" Level="0" Durability="10" Probability="250000" /> <!-- Jewel of Guardian x10 [TROPHYFIX] Index was 14 (Jewel of Soul, duplicate) -->
 			<Item Cat="12" Index="151" Level="0" Durability="0" Probability="50000" /> <!-- Spirit Powder -->
 			<Item Cat="14" Index="13" Level="0" Durability="10" Probability="50000" /> <!-- Jewel of Bless x10 -->
 		</Combination>
@@ -138,8 +137,8 @@
 		<Combination Level="9">
 			<Item Cat="12" Index="60" Level="0" Durability="0" Probability="150000" /> <!-- Seed (Fire) - (Level type)Attack/Wizardry Increase -->
 			<Item Cat="12" Index="60" Level="1" Durability="0" Probability="150000" /> <!-- Seed (Fire) - Attack speed Increase -->
-			<Item Cat="12" Index="60" Level="2" Durability="0" Probability="150000" /> <!-- Seed (Fire) - Maximum Attack/Wizardry Increase -->
-			<Item Cat="12" Index="60" Level="3" Durability="0" Probability="150000" /> <!-- Seed (Fire) - Minimum Attack/Wizardry Increase -->
+			<Item Cat="12" Index="60" Level="2" Durability="0" Probability="125000" /> <!-- Seed (Fire) - Maximum Attack/Wizardry Increase [TROPHYFIX] was 150000 -->
+			<Item Cat="12" Index="60" Level="3" Durability="0" Probability="125000" /> <!-- Seed (Fire) - Minimum Attack/Wizardry Increase [TROPHYFIX] was 150000 -->
 			<Item Cat="12" Index="60" Level="4" Durability="0" Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
 			<Item Cat="12" Index="60" Level="5" Durability="0" Probability="100000" /> <!-- Seed (Fire) - AG cost decrease -->
 			<Item Cat="12" Index="64" Level="0" Durability="0" Probability="50000" /> <!-- Seed (Lightning) - Excellent damage Increase -->

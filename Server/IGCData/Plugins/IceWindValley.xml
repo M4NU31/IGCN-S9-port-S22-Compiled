@@ -132,7 +132,7 @@
 // STRICTLY NO COMMENTS INSIDE TAGS
 -->
 
-<IceWindValley Enabled="0" ServerCode="0" Type="1">
+<IceWindValley Enabled="1" ServerCode="0" Type="1">
 	<Schedule>
 		<Start DayOfWeek="0" RegHour="7" RegMinute="50" RegDuration="5" Hour="8" Minute="0" Duration="30" />
 		<Start DayOfWeek="1" RegHour="7" RegMinute="50" RegDuration="5" Hour="8" Minute="0" Duration="30" />

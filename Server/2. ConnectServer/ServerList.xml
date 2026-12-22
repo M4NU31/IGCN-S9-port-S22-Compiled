@@ -12,5 +12,5 @@
 	<Server Code="13" Name="Arca" IP="127.0.0.1" Port="57913" Visible="0" />
 	<Server Code="14" Name="Siege" IP="127.0.0.1" Port="57914" Visible="0" />
 	<Server Code="15" Name="Instance" IP="127.0.0.1" Port="57915" Visible="0" />
-	<Server Code="480" Name="BattleCore" IP="127.0.0.1" Port="57120" Visible="1" />
+	<Server Code="120" Name="BattleCore" IP="127.0.0.1" Port="57120" Visible="1" />
 </ServerList>
